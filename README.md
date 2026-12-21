@@ -9,7 +9,7 @@
 <img width="580" height="367" alt="image" src="https://github.com/user-attachments/assets/79689c40-e50e-4244-aba8-127e75da071c" />
 
 
-$\texttt{\color{#99eeff}the irl astro}$
+$\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
 
 being remakes ok
 
