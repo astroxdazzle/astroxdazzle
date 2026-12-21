@@ -14,7 +14,7 @@ $\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
 being remakes ok
 
 <details>
-<summary>$\texttt{\color{#d1f7ff}the coolest}$ </summary>
+<summary>$\texttt{\color{#d1f7ff}Oh, I Will Ruin You.}$ </summary>
 tsundere boy wip
   </details>
 
