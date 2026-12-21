@@ -13,6 +13,7 @@ $\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
 <details>
 <summary>$\texttt{\color{#d1f7ff}Oh, I Will Ruin You.}$ </summary>
 $\texttt{\color{#e8f8ff}" probably the song tongues and teeth by the crane wives if it got turned into Astro, actually. "}$
+  
   $\texttt{\color{#d1f7ff}Astro}$ or $\texttt{\color{#d1f7ff}Venus}$ 𓏻 He/Hym
   </details>
 
