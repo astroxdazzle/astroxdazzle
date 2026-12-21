@@ -1,8 +1,7 @@
 <div align="center">
 
-<img alt="Static Badge" src="https://img.shields.io/badge/what%20are%20you-afraid%20of%20losing%3F-%23dbefff?style=plastic&labelColor=%237e7c99">
-
 <img width="1280" height="406" alt="image" src="https://github.com/user-attachments/assets/e493157e-1a3f-4397-b24a-22e14b125ef1" />
+<img alt="Static Badge" src="https://img.shields.io/badge/what%20are%20you-afraid%20of%20losing%3F-%23dbefff?style=plastic&labelColor=%237e7c99">
 <img width="580" height="367" alt="image" src="https://github.com/user-attachments/assets/79689c40-e50e-4244-aba8-127e75da071c" />
 
 
