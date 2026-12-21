@@ -15,6 +15,10 @@ $\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
 $\texttt{\color{#e8f8ff}" probably the song tongues and teeth by the crane wives if it got turned into Astro, actually. "}$
   
   $\texttt{\color{#d1f7ff}Astro}$ or $\texttt{\color{#d1f7ff}Venus}$ 𓏻 He/Hym
+  
+
+taken [♡](https://github.com/DazzleXAstro)
+
   </details>
 
 <img width="1280" height="406" alt="image" src="https://github.com/user-attachments/assets/7d45acbd-10a8-4ec3-82ad-be5527f2a1af" />
