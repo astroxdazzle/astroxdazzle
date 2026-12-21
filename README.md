@@ -14,10 +14,18 @@ $\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
 <summary>$\texttt{\color{#d1f7ff}Oh, I Will Ruin You.}$ </summary>
 $\texttt{\color{#e8f8ff}" probably the song tongues and teeth by the crane wives if it got turned into Astro, actually. "}$
   
-  $\texttt{\color{#d1f7ff}Astro}$ or $\texttt{\color{#d1f7ff}Venus}$ 𓏻 He/Hym
-  
 
-taken [♡](https://github.com/DazzleXAstro)
+$\texttt{\color{#d1f7ff}Astro}$ or $\texttt{\color{#d1f7ff}Venus}$ 𓏻 He/Hym
+  
+Astro yumes DNI ok lol
+
+taken [♡](https://github.com/DazzleXAstro) ⋮ I like Dandy's World, and just existing
+
+Average Alter in a DID sys hello everyone
+
+sx/so 8w7 826 hmmmmmm 👀
+
+(MTC note: dis guy luvs his furiends and wuld dai fur dem dyont let hys dgaf facade fool kyu)
 
   </details>
 
