@@ -8,7 +8,7 @@
 
 <img width="580" height="367" alt="image" src="https://github.com/user-attachments/assets/79689c40-e50e-4244-aba8-127e75da071c" />
 
-
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Unna&letterSpacing=&pause=1000&color=BCE5F7&width=435&lines=Now+I+Know+That+You+Mean+So+Well%2C;...+But+I+Am+Not+A+Vessel+For+Your+Good+Intent.;I+Will+Only+Break+Your+Pretty+Things%2C;I+Will+Only+Wring+You+Dry+Of+Everything.;But+If+You're+Fine+With+That...;You+Can+Be+Mine+Like+That." alt="Typing SVG" /></a>
 $\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
 
 being remakes ok
