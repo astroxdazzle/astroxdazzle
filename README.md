@@ -10,12 +10,9 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Unna&letterSpacing=&pause=1000&color=BCE5F7&width=435&lines=Now+I+Know+That+You+Mean+So+Well%2C;...+But+I+Am+Not+A+Vessel+For+Your+Good+Intent.;I+Will+Only+Break+Your+Pretty+Things%2C;I+Will+Only+Wring+You+Dry+Of+Everything.;But+If+You're+Fine+With+That...;You+Can+Be+Mine+Like+That." alt="Typing SVG" /></a>
 $\texttt{\color{#e8f8ff}tongues and teeth — the cranewives}$
-
-being remakes ok
-
 <details>
 <summary>$\texttt{\color{#d1f7ff}Oh, I Will Ruin You.}$ </summary>
-tsundere boy wip
+$\texttt{\color{#e8f8ff}" probably the song tongues and teeth by the crane wives if it got turned into Astro, actually. "}$
   </details>
 
 <img width="1280" height="406" alt="image" src="https://github.com/user-attachments/assets/7d45acbd-10a8-4ec3-82ad-be5527f2a1af" />
